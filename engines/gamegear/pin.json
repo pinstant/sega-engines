@@ -1,0 +1,118 @@
+{
+  "sdk_min": "1.0.0-rc12",
+  "manifest": {
+    "id": "org.pinstant.engine.gamegear",
+    "title": "Game Gear Engine",
+    "version": 2,
+    "version_name": "0.1.1-preview",
+    "creator": {
+      "id": "madninja",
+      "name": "mad ninja"
+    },
+    "category": "Engines",
+    "age_rating": {
+      "system": "PEGI",
+      "value": 3
+    },
+    "description": "On-device Game Gear cartridges via TotalSMS. Keyboard arrows move; Z/X are buttons 1/2; Enter is Pause/Start. F5 saves, F8 loads, F6 resets. Home opens the system menu. 48 kHz stereo and per-game SRAM. Initial compatibility testing covers the included homebrew.",
+    "license": "MIT",
+    "links": [
+      {
+        "type": "source",
+        "url": "https://pinstant.ezmuze.co.uk/files/packages/org.pinstant.engine.gamegear/org.pinstant.engine.gamegear-2.tar.zst",
+        "label": "Complete buildable source included in package"
+      }
+    ],
+    "media": {
+      "icon": "media/icon.png",
+      "hero": "media/hero.png",
+      "logo": "media/logo.png",
+      "card": "media/card.png",
+      "cover": "media/cover.png"
+    },
+    "type": "engine",
+    "provides": [
+      {
+        "format": "gamegear",
+        "name": "Game Gear",
+        "kind": "system",
+        "extensions": [
+          ".gg"
+        ],
+        "format_api": 1,
+        "system": {
+          "name": "Game Gear",
+          "maker": "Sega",
+          "year": 1990,
+          "generation": 4,
+          "description": "Sega Game Gear cartridge hardware and independent homebrew.",
+          "media": {
+            "icon": "media/systems/gamegear/icon.png",
+            "hero": "media/systems/gamegear/hero.png",
+            "logo": "media/systems/gamegear/logo.png",
+            "card": "media/systems/gamegear/card.png"
+          }
+        }
+      }
+    ],
+    "tags": [
+      "homebrew",
+      "emulator"
+    ]
+  },
+  "build": {
+    "sources": [
+      "../../src/main.c",
+      "../../src/state.c",
+      "../../src/sega8.c",
+      "../../vendor/totalsms/sms.c",
+      "../../vendor/totalsms/sms_bus.c",
+      "../../vendor/totalsms/sms_joypad.c",
+      "../../vendor/totalsms/sms_rom_database.c",
+      "../../vendor/totalsms/sms_savestate.c",
+      "../../vendor/totalsms/sms_vdp.c",
+      "../../vendor/totalsms/sms_z80.c",
+      "../../vendor/sn76489/sn76489.c",
+      "../../vendor/sn76489/blargg/*.c",
+      "../../vendor/scheduler/scheduler.c"
+    ],
+    "include": [
+      "../../src",
+      "../../vendor/totalsms",
+      "../../vendor/sn76489",
+      "../../vendor/scheduler"
+    ],
+    "libs": [],
+    "defines": [
+      "NDEBUG",
+      "SMS_PIXEL_WIDTH=32",
+      "EM_SYSTEM=1"
+    ],
+    "cflags": [
+      "-Wall",
+      "-Wno-unused-variable",
+      "-Wno-unused-function",
+      "-O3",
+      "-flto=thin"
+    ],
+    "stack_size": 1048576,
+    "data": [
+      {
+        "from": "../../source/engine-source.zip",
+        "to": "source/engine-source.zip"
+      },
+      {
+        "from": "wordmark-source.json",
+        "to": "source/wordmark-source.json"
+      }
+    ],
+    "licenses": [
+      "../../LICENSE",
+      "../../licenses/totalsms-MIT.txt",
+      "../../licenses/sn76489-MIT.txt",
+      "../../licenses/scheduler-MIT.txt",
+      "../../licenses/blip-buf-MIT.txt",
+      "../../licenses/ARTWORK.txt"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+build/
+dist/
+**/build/
+**/dist/
+*.o
+*.obj
+*.exe
+*.elf
+*.a
+*.lib
+*.pyc
+__pycache__/
+/source/engine-source.zip

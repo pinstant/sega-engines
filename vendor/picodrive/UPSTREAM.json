@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/irixxxx/picodrive",
+  "commit": "91a378c503e3ae7fa1966b19b55b18f234b98f60",
+  "patches": [
+    "Provide the omitted PicoPrepareMS no-op for NO_SMS builds"
+  ],
+  "distribution": "Noncommercial only; user confirmed Pinstant is entirely noncommercial",
+  "dependencies": {
+    "emu2413": "a1d5120903b75f93d3eb7690e34a29c0b4add903"
+  }
+}

@@ -1,0 +1,57 @@
+[
+  {
+    "id": "org.pinstant.mastersystem.akanoid",
+    "version": 2,
+    "media": {
+      "media/card.png": "47dc39a56454d86ef3946264d84a4dadf3f25426f8f05ff80e9657d098de9f3d",
+      "media/cover.png": "13b1049580b242a4036699fe273e2e890e28fb92545737ac4ad5d6d88f3a7ff3",
+      "media/hero.png": "21e3315a1f25d76c9c6dc1d01f167570ff7f4e5d3bbb5e028908b048149f1100",
+      "media/icon.png": "2198ec74c01da48eaa6f1e439ec4f96f180962af903bdd64f1af4101003e631b",
+      "media/logo.png": "a53c9cddc55b5ee5c884c094373637920fe5e64f7601bea15f1c66a0de2158c3"
+    }
+  },
+  {
+    "id": "org.pinstant.mastersystem.lander1",
+    "version": 2,
+    "media": {
+      "media/card.png": "6aa2310022b44e89ebc37e699a2371d0cc8e9c152e2b7e25b6acae3b219519ab",
+      "media/cover.png": "e003d09a4f50bdd4f03328a2164ce4b5f33c2184affad639a1ca3ea358ca3ec9",
+      "media/hero.png": "b2cce323724c38cf02472b73f646d24512dbb88f675d0d461c7134eb8cd9f2ac",
+      "media/icon.png": "cbbf6d0c0f86172606c76a9e372025783e902a2d1b9f09f7a5faf51c3d215fb7",
+      "media/logo.png": "ac0a2978219121c038055a913d43a83b77dfa8336486a3a412d74a403daa802c"
+    }
+  },
+  {
+    "id": "org.pinstant.gamegear.akanoid",
+    "version": 2,
+    "media": {
+      "media/card.png": "0e9288e962844f2eac24afbf69e233b20ae8e07202bd12a434e3c40a649ae9bd",
+      "media/cover.png": "8e2aa819d5847c5574027bb6785d65b7f75d8f12ccaf4b388cca7a41c6c2f15e",
+      "media/hero.png": "f73fa10708bc6dcb84a7711e290561df319ce0c2c309d147971338847e3ebdc8",
+      "media/icon.png": "3980c2447e0750e913f9a84c40d5fa05705d4e0896f4e901c281f2874bb54028",
+      "media/logo.png": "a53c9cddc55b5ee5c884c094373637920fe5e64f7601bea15f1c66a0de2158c3"
+    }
+  },
+  {
+    "id": "org.pinstant.gamegear.petris",
+    "version": 2,
+    "media": {
+      "media/card.png": "083571bebe17b5cc7e99f335dc643ec9b9cd55f036d54a8a741675a702c7bb2f",
+      "media/cover.png": "b915ce3e2856d82759568e73f550003c1a7e59a674d3156b7726f6ca159ee042",
+      "media/hero.png": "8e9e21131537f22783797c5094e923d6e45c94cef28f82e045c7fc3a953b4f48",
+      "media/icon.png": "697eedd219935a346fe660ce41c6c9556b44942c7024a0f2046cdd136f4e60c6",
+      "media/logo.png": "fdc27e10f1307ac164f76387ead5298b5bd2d38bc1834a4712f8edf4df3487be"
+    }
+  },
+  {
+    "id": "org.pinstant.32x.noudar",
+    "version": 2,
+    "media": {
+      "media/card.png": "8a10a822485ca7500d15e78ded71a101839f5c5bae61c962f846217cf2163f08",
+      "media/cover.png": "542b19e95a098b1bf6db13f79af10a5195747fe58240efbd94f8e8412f4b761a",
+      "media/hero.png": "a6f2f2f655c147dd522f07b3a1503503a6c742215cca9d9d54b64929d4556fe5",
+      "media/icon.png": "ae86de2d853b6b380326179333c9ccf87f3a33ba24787527f0209e795ecc7b9d",
+      "media/logo.png": "3664bc8e0cc35f5613ca970dbd5e168a57242471e82403505f1a76da0df6ecac"
+    }
+  }
+]

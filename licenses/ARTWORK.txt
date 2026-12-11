@@ -1,0 +1,11 @@
+Console identification artwork
+
+Original Master System, Game Gear and 32X wordmarks were supplied by the project owner
+from ~/Downloads/logos on 6 December 2026. Original PNG bytes
+are retained as media/wordmark-original.png. Sega marks identify the emulated
+hardware and remain the property of their owners. No endorsement is claimed.
+
+Game Gear uses a light-lettering display variant for dark dashboard surfaces.
+The supplied outline, alpha geometry and coloured slashes are preserved.
+Source hashes and transformation details are in source/wordmark-source.json.
+Emulator source licences are independent of these identification assets.

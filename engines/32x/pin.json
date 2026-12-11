@@ -1,0 +1,165 @@
+{
+  "sdk_min": "1.0.0-rc12",
+  "manifest": {
+    "id": "org.pinstant.engine.32x",
+    "title": "32X Engine",
+    "version": 2,
+    "version_name": "0.1.1-preview",
+    "creator": {
+      "id": "madninja",
+      "name": "mad ninja"
+    },
+    "category": "Engines",
+    "age_rating": {
+      "system": "PEGI",
+      "value": 3
+    },
+    "description": "Noncommercial on-device Sega 32X cartridge engine using PicoDrive portable interpreters. No external BIOS required. Two six-button controllers, 48 kHz stereo, SRAM and F5/F8 save states. Arrows move; Z/X/C=A/B/C; A/S/D=X/Y/Z; Enter=Start, right Shift=Mode. F6 resets; Home opens the system menu. No Sega CD, archives or compressed ROMs. Compatibility and speed vary.",
+    "license": "LicenseRef-PicoDrive",
+    "links": [
+      {
+        "type": "source",
+        "url": "https://pinstant.ezmuze.co.uk/files/packages/org.pinstant.engine.32x/org.pinstant.engine.32x-2.tar.zst",
+        "label": "Complete buildable source included in package"
+      }
+    ],
+    "media": {
+      "icon": "media/icon.png",
+      "hero": "media/hero.png",
+      "logo": "media/logo.png",
+      "card": "media/card.png",
+      "cover": "media/cover.png"
+    },
+    "type": "engine",
+    "provides": [
+      {
+        "format": "32x",
+        "name": "32X",
+        "kind": "system",
+        "extensions": [
+          ".32x"
+        ],
+        "format_api": 1,
+        "system": {
+          "name": "32X",
+          "maker": "Sega",
+          "year": 1994,
+          "generation": 5,
+          "description": "The dual-SH2 cartridge expansion for Mega Drive/Genesis and independent homebrew.",
+          "media": {
+            "icon": "media/systems/32x/icon.png",
+            "hero": "media/systems/32x/hero.png",
+            "logo": "media/systems/32x/logo.png",
+            "card": "media/systems/32x/card.png"
+          }
+        }
+      }
+    ],
+    "tags": [
+      "homebrew",
+      "emulator"
+    ]
+  },
+  "build": {
+    "sources": [
+      "../../src/main.c",
+      "../../src/state.c",
+      "../../src/pico32.c",
+      "../../vendor/picodrive/pico/cart.c",
+      "../../vendor/picodrive/pico/debug.c",
+      "../../vendor/picodrive/pico/draw.c",
+      "../../vendor/picodrive/pico/draw2.c",
+      "../../vendor/picodrive/pico/eeprom.c",
+      "../../vendor/picodrive/pico/memory.c",
+      "../../vendor/picodrive/pico/misc.c",
+      "../../vendor/picodrive/pico/mode4.c",
+      "../../vendor/picodrive/pico/patch.c",
+      "../../vendor/picodrive/pico/pico.c",
+      "../../vendor/picodrive/pico/sek.c",
+      "../../vendor/picodrive/pico/state.c",
+      "../../vendor/picodrive/pico/videoport.c",
+      "../../vendor/picodrive/pico/z80if.c",
+      "../../vendor/picodrive/pico/cd/cdc.c",
+      "../../vendor/picodrive/pico/cd/cdd.c",
+      "../../vendor/picodrive/pico/cd/cd_image.c",
+      "../../vendor/picodrive/pico/cd/cd_parse.c",
+      "../../vendor/picodrive/pico/cd/gfx.c",
+      "../../vendor/picodrive/pico/cd/gfx_dma.c",
+      "../../vendor/picodrive/pico/cd/mcd.c",
+      "../../vendor/picodrive/pico/cd/megasd.c",
+      "../../vendor/picodrive/pico/cd/memory.c",
+      "../../vendor/picodrive/pico/cd/misc.c",
+      "../../vendor/picodrive/pico/cd/pcm.c",
+      "../../vendor/picodrive/pico/cd/sek.c",
+      "../../vendor/picodrive/pico/32x/32x.c",
+      "../../vendor/picodrive/pico/32x/draw.c",
+      "../../vendor/picodrive/pico/32x/memory.c",
+      "../../vendor/picodrive/pico/32x/pwm.c",
+      "../../vendor/picodrive/pico/32x/sh2soc.c",
+      "../../vendor/picodrive/pico/pico/pico.c",
+      "../../vendor/picodrive/pico/pico/xpcm.c",
+      "../../vendor/picodrive/pico/carthw/carthw.c",
+      "../../vendor/picodrive/pico/carthw/eeprom_spi.c",
+      "../../vendor/picodrive/pico/carthw/svp/memory.c",
+      "../../vendor/picodrive/pico/carthw/svp/ssp16.c",
+      "../../vendor/picodrive/pico/carthw/svp/svp.c",
+      "../../vendor/picodrive/pico/sound/mix.c",
+      "../../vendor/picodrive/pico/sound/resampler.c",
+      "../../vendor/picodrive/pico/sound/sn76496.c",
+      "../../vendor/picodrive/pico/sound/sound.c",
+      "../../vendor/picodrive/pico/sound/vgm.c",
+      "../../vendor/picodrive/pico/sound/ym2413.c",
+      "../../vendor/picodrive/pico/sound/ym2612.c",
+      "../../vendor/picodrive/cpu/fame/famec.c",
+      "../../vendor/picodrive/cpu/cz80/cz80.c",
+      "../../vendor/picodrive/cpu/drc/cmn.c",
+      "../../vendor/picodrive/cpu/sh2/sh2.c",
+      "../../vendor/picodrive/cpu/sh2/mame/sh2pico.c",
+      "../../vendor/picodrive/zlib/adler32.c",
+      "../../vendor/picodrive/zlib/crc32.c",
+      "../../vendor/picodrive/zlib/inflate.c",
+      "../../vendor/picodrive/zlib/inffast.c",
+      "../../vendor/picodrive/zlib/inftrees.c",
+      "../../vendor/picodrive/zlib/zutil.c",
+      "../../vendor/picodrive/unzip/unzip.c"
+    ],
+    "include": [
+      "../../src",
+      "../../vendor/picodrive",
+      "../../vendor/picodrive/zlib"
+    ],
+    "libs": [],
+    "defines": [
+      "NDEBUG",
+      "EMU_F68K",
+      "_USE_CZ80",
+      "NO_SMS",
+      "EM_SYSTEM=2"
+    ],
+    "cflags": [
+      "-Wall",
+      "-Wno-unused-variable",
+      "-Wno-unused-function",
+      "-O3",
+      "-flto=thin"
+    ],
+    "stack_size": 1048576,
+    "data": [
+      {
+        "from": "../../source/engine-source.zip",
+        "to": "source/engine-source.zip"
+      },
+      {
+        "from": "wordmark-source.json",
+        "to": "source/wordmark-source.json"
+      }
+    ],
+    "licenses": [
+      "../../licenses/PicoDrive.txt",
+      "../../LICENSE",
+      "../../licenses/emu2413-MIT.txt",
+      "../../licenses/zlib.txt",
+      "../../licenses/ARTWORK.txt"
+    ]
+  }
+}

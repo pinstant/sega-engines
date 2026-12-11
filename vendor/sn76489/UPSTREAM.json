@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/ITotalJustice/sn76489",
+  "commit": "7da8d06e315878b56a7fe9fc641b8c499cc5336e",
+  "patches": [
+    "Use defined bounded multiplication for signed high-pass filter scaling in the C blip_buf"
+  ],
+  "tag": "v1.2.1"
+}

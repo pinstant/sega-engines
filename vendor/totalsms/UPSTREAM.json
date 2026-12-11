@@ -1,0 +1,10 @@
+{
+  "repository": "https://github.com/ITotalJustice/TotalSMS",
+  "commit": "05bbb8bbd931d21653cbb6dd7a75a5b198c86c29",
+  "patches": [
+    "Define sms_static_assert even when the host assert.h already defines static_assert",
+    "Rebuild cartridge memory maps after reset without clearing SRAM",
+    "Honour the exact-timing setter argument (upstream always enabled it)",
+    "Recognise standard 8/16/48 KiB and 1 MiB header size codes; allocation still bounded by wrapper"
+  ]
+}

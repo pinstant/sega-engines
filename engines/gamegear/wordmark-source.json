@@ -1,0 +1,7 @@
+{
+  "source": "the project owner: Downloads/logos/gamegear.png",
+  "original_sha256": "6b04bb044985a1b97d5266b4c59b6915b95dc21129a17f13057a294ed977be53",
+  "display_sha256": "684d2f39bebd6bbf3b98533af13f9e4a959c748656e42bafdbbea4f232214771",
+  "alpha_sha256": "c5b893419e605307f988008dc5e6ea2096eb55fdbc621842aea0ca35533e6138",
+  "transform": "trim transparent margins; fit within 1280x400; light lettering for dark surfaces, original alpha and coloured slashes retained"
+}

@@ -1,0 +1,18 @@
+Game presentation artwork
+
+Console wordmarks identify compatibility. The original Master System, Game Gear
+and 32X marks were supplied by the project owner; Sega retains its marks. No endorsement or
+manufacturer approval is claimed. Game Gear uses the documented light-lettering
+variant with its original letter shapes, alpha and coloured slashes preserved.
+
+Retained illustrations, title treatments, prompts and source selection are in
+artwork/. A_KANOID uses previously generated ImageGen illustration/title masters.
+Dungeons of Noudar uses its credited BSD source title and a previously generated
+ImageGen illustration. Lander1 uses jmimu's original GPL artwork. Petris uses
+bbbbbr's CC-BY-NC-SA-4.0 artwork with its original notices retained. These
+presentation assets do not change the ROM/source licence. Derivative source-art
+rights remain governed by their applicable notices and attribution.
+
+The fixed console-specific layouts are Pinstant presentation. Plus Jakarta Sans
+is bundled under the SIL Open Font License; see OFL.txt. The renderer and font
+are included so the presentation can be reproduced from the retained inputs.
